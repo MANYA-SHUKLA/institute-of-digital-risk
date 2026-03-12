@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Institute of Digital Risk | Advancing the Future of Digital Risk</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon-ms.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#" class="logo-link">
+        <img src="assets/logo-full.svg" alt="Institute of Digital Risk" class="logo-img logo-full" width="200" height="40">
+        <img src="assets/logo-icon-only.svg" alt="Institute of Digital Risk" class="logo-img logo-icon" width="40" height="40">
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#pillars">Our Model</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <h1 class="hero-headline">Advancing the Future of Digital Risk</h1>
+        <p class="hero-subhead">We train and deploy digital risk practitioners—combining academic collaboration with industry practice to build the next generation of leaders in cyber, technology and AI risk.</p>
+        <div class="hero-ctas">
+          <a href="#pillars" class="btn btn-primary">Explore Programs</a>
+          <a href="#contact" class="btn btn-secondary">Hire Talent</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title">About IDR</h2>
+        <div class="about-content">
+          <p>The Institute of Digital Risk (IDR) is an industry-led training and deployment institute focused on digital, cyber and technology risk in regulated, high-consequence environments. We bridge the gap between academic insight and real-world delivery.</p>
+          <p>Through our UK university partnership and direct engagement with employers, we develop practitioners who understand both the theory of risk frameworks and how to apply them—from NIST and ISO 27001 to NIS2 and emerging AI governance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pillars" class="section pillars">
+      <div class="container">
+        <h2 class="section-title">Our Model</h2>
+        <p class="pillars-intro">Train – hire – innovate – deploy. Our core pillars support the full lifecycle of digital risk capability.</p>
+        <div class="pipeline">
+          <span class="pipeline-step">Train</span>
+          <span class="pipeline-arrow" aria-hidden="true">→</span>
+          <span class="pipeline-step">Hire</span>
+          <span class="pipeline-arrow" aria-hidden="true">→</span>
+          <span class="pipeline-step">Innovate</span>
+          <span class="pipeline-arrow" aria-hidden="true">→</span>
+          <span class="pipeline-step">Deploy</span>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <img src="assets/logo-icon-only.svg" alt="" width="48" height="48">
+            </div>
+            <h3 class="card-title">Academy</h3>
+            <p class="card-text">Training and bootcamps for students and professionals. Build foundational and advanced skills in digital and cyber risk, aligned to industry needs.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <img src="assets/logo-icon-only.svg" alt="" width="48" height="48">
+            </div>
+            <h3 class="card-title">Innovation & Incubation</h3>
+            <p class="card-text">Developing IP, future risk models and AI governance. We invest in research and tools that define how organisations manage digital risk tomorrow.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <img src="assets/logo-icon-only.svg" alt="" width="48" height="48">
+            </div>
+            <h3 class="card-title">Advisory Services</h3>
+            <p class="card-text">Helping organisations implement frameworks such as NIST, ISO 27001 and NIS2. Practical support to embed standards and mature your risk posture.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="community" class="section community">
+      <div class="container">
+        <h2 class="section-title">Who We Serve</h2>
+        <div class="community-content">
+          <p>Our community includes students, early-career professionals and practitioners in sectors such as financial services and critical infrastructure who are seeking to upskill in digital and cyber risk. Whether you are entering the field or deepening your expertise, IDR connects you with rigorous training, industry projects and deployment pathways.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="contact-intro">Register your interest or send us a message. We’ll respond as soon as we can.</p>
+        <form class="contact-form" action="#" method="post" aria-label="Register interest or contact form">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Manya Shukla" autocomplete="name">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="shuklamanya99@gmail.com" autocomplete="email">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Hey Manya Shukla"></textarea>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+        <p class="contact-fallback">Or email us at <a href="mailto:shuklamanya99@gmail.com">shuklamanya99@gmail.com</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="popup-overlay" class="popup-overlay" aria-hidden="true">
+    <div class="popup" role="dialog" aria-labelledby="popup-title" aria-modal="true">
+      <h2 id="popup-title" class="popup-title">Message sent</h2>
+      <p class="popup-message" id="popup-message"></p>
+      <button type="button" class="btn btn-primary popup-close" aria-label="Close">OK</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">&copy; Institute of Digital Risk. All rights reserved.</p>
+      <p class="footer-credit">Made with love by <a href="https://wa.me/918005586588" target="_blank" rel="noopener noreferrer">Manya Shukla</a> · <a href="https://wa.me/918005586588" target="_blank" rel="noopener noreferrer">+91 8005586588</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
